@@ -72,6 +72,11 @@ curl -X POST http://localhost:3000/api/v1/auth/register \
   }'
 ```
 
+*(Note for Windows CMD users: You need to escape the inner double quotes and use double quotes on the outside like this:)*
+```cmd
+curl -X POST http://localhost:3000/api/v1/auth/register -H "Content-Type: application/json" -d "{\"email\": \"test@example.com\", \"password\": \"Password123!\", \"fullName\": \"Test User\"}"
+```
+
 **Response (201 Created):**
 ```json
 {
